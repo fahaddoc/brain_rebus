@@ -1,0 +1,246 @@
+[
+  {
+    "id": "easy_001",
+    "answer": "THINK TWICE",
+    "acceptedAnswers": ["THINK TWICE", "THINK TWO TIMES"],
+    "difficulty": "easy",
+    "hint1": "The same word appears two times.",
+    "hint2": "Another word for two times is twice.",
+    "items": [
+      {"type": "text", "text": "THINK", "x": 0.5, "y": 0.38, "fontSize": 34, "rotation": 0},
+      {"type": "text", "text": "THINK", "x": 0.5, "y": 0.58, "fontSize": 34, "rotation": 0}
+    ]
+  },
+  {
+    "id": "easy_002",
+    "answer": "MAN OVERBOARD",
+    "acceptedAnswers": ["MAN OVERBOARD", "MAN OVER BOARD"],
+    "difficulty": "easy",
+    "hint1": "One word is above another.",
+    "hint2": "A sailor might fall this way.",
+    "items": [
+      {"type": "text", "text": "MAN", "x": 0.5, "y": 0.32, "fontSize": 34, "rotation": 0},
+      {"type": "text", "text": "BOARD", "x": 0.5, "y": 0.62, "fontSize": 34, "rotation": 0}
+    ]
+  },
+  {
+    "id": "easy_003",
+    "answer": "HEAD OVER HEELS",
+    "acceptedAnswers": ["HEAD OVER HEELS", "HEAD OVER HEEL"],
+    "difficulty": "easy",
+    "hint1": "One word sits on top of another.",
+    "hint2": "You might fall this way when in love.",
+    "items": [
+      {"type": "text", "text": "HEAD", "x": 0.5, "y": 0.32, "fontSize": 34, "rotation": 0},
+      {"type": "text", "text": "HEELS", "x": 0.5, "y": 0.62, "fontSize": 34, "rotation": 0}
+    ]
+  },
+  {
+    "id": "easy_004",
+    "answer": "TRICYCLE",
+    "acceptedAnswers": ["TRICYCLE", "TRI CYCLE"],
+    "difficulty": "easy",
+    "hint1": "The same word appears three times.",
+    "hint2": "Tri means three.",
+    "items": [
+      {"type": "text", "text": "CYCLE", "x": 0.25, "y": 0.5, "fontSize": 28, "rotation": 0},
+      {"type": "text", "text": "CYCLE", "x": 0.5, "y": 0.5, "fontSize": 28, "rotation": 0},
+      {"type": "text", "text": "CYCLE", "x": 0.75, "y": 0.5, "fontSize": 28, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_005",
+    "answer": "READING BETWEEN THE LINES",
+    "acceptedAnswers": ["READING BETWEEN THE LINES"],
+    "difficulty": "medium",
+    "hint1": "Look at what sits between the dashes.",
+    "hint2": "It means finding hidden meaning in text.",
+    "items": [
+      {"type": "text", "text": "────────", "x": 0.5, "y": 0.28, "fontSize": 20, "rotation": 0},
+      {"type": "text", "text": "READING", "x": 0.5, "y": 0.5, "fontSize": 30, "rotation": 0},
+      {"type": "text", "text": "────────", "x": 0.5, "y": 0.72, "fontSize": 20, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_006",
+    "answer": "SPLIT LEVEL",
+    "acceptedAnswers": ["SPLIT LEVEL"],
+    "difficulty": "medium",
+    "hint1": "The word is broken into two parts.",
+    "hint2": "A house with two floor heights.",
+    "items": [
+      {"type": "text", "text": "LE", "x": 0.30, "y": 0.5, "fontSize": 36, "rotation": 0},
+      {"type": "text", "text": "VEL", "x": 0.70, "y": 0.5, "fontSize": 36, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_007",
+    "answer": "UPSIDE DOWN",
+    "acceptedAnswers": ["UPSIDE DOWN"],
+    "difficulty": "medium",
+    "hint1": "One word is upside down beneath another.",
+    "hint2": "Turn something the wrong way up.",
+    "items": [
+      {"type": "text", "text": "UPSIDE", "x": 0.5, "y": 0.28, "fontSize": 28, "rotation": 0},
+      {"type": "text", "text": "DOWN", "x": 0.5, "y": 0.65, "fontSize": 36, "rotation": 180}
+    ]
+  },
+  {
+    "id": "medium_008",
+    "answer": "LONG TIME NO SEE",
+    "acceptedAnswers": ["LONG TIME NO SEE"],
+    "difficulty": "medium",
+    "hint1": "LONG and TIME are shown; SEE is tiny and NO is small.",
+    "hint2": "A greeting after a long absence.",
+    "items": [
+      {"type": "text", "text": "LONG", "x": 0.5, "y": 0.22, "fontSize": 22, "rotation": 0},
+      {"type": "text", "text": "T  I  M  E", "x": 0.5, "y": 0.46, "fontSize": 36, "rotation": 0},
+      {"type": "text", "text": "NO", "x": 0.38, "y": 0.62, "fontSize": 16, "rotation": 0},
+      {"type": "text", "text": "SEE", "x": 0.65, "y": 0.72, "fontSize": 16, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_009",
+    "answer": "BACK TO BACK",
+    "acceptedAnswers": ["BACK TO BACK"],
+    "difficulty": "medium",
+    "hint1": "Two words face opposite directions.",
+    "hint2": "Standing with your back against someone else's.",
+    "items": [
+      {"type": "text", "text": "BACK", "x": 0.35, "y": 0.5, "fontSize": 32, "rotation": 0},
+      {"type": "text", "text": "BACK", "x": 0.65, "y": 0.5, "fontSize": 32, "rotation": 180}
+    ]
+  },
+  {
+    "id": "easy_010",
+    "answer": "MIDDLE AGE",
+    "acceptedAnswers": ["MIDDLE AGE"],
+    "difficulty": "easy",
+    "hint1": "AGE sits in the middle — what word describes that position?",
+    "hint2": "The period between youth and old age.",
+    "items": [
+      {"type": "text", "text": "AGE", "x": 0.5, "y": 0.5, "fontSize": 36, "rotation": 0}
+    ]
+  },
+  {
+    "id": "easy_011",
+    "answer": "HIGH CHAIR",
+    "acceptedAnswers": ["HIGH CHAIR"],
+    "difficulty": "easy",
+    "hint1": "The word is near the top.",
+    "hint2": "A tall seat for a toddler.",
+    "items": [
+      {"type": "text", "text": "CHAIR", "x": 0.5, "y": 0.2, "fontSize": 34, "rotation": 0}
+    ]
+  },
+  {
+    "id": "easy_012",
+    "answer": "LOW PROFILE",
+    "acceptedAnswers": ["LOW PROFILE"],
+    "difficulty": "easy",
+    "hint1": "The word is near the bottom.",
+    "hint2": "Staying out of the spotlight.",
+    "items": [
+      {"type": "text", "text": "PROFILE", "x": 0.5, "y": 0.82, "fontSize": 30, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_013",
+    "answer": "CROSS ROADS",
+    "acceptedAnswers": ["CROSS ROADS", "CROSSROADS"],
+    "difficulty": "medium",
+    "hint1": "Two words intersect.",
+    "hint2": "Where two streets meet.",
+    "items": [
+      {"type": "text", "text": "ROAD", "x": 0.5, "y": 0.5, "fontSize": 32, "rotation": 0},
+      {"type": "text", "text": "ROAD", "x": 0.5, "y": 0.5, "fontSize": 32, "rotation": 90}
+    ]
+  },
+  {
+    "id": "easy_014",
+    "answer": "SIDE BY SIDE",
+    "acceptedAnswers": ["SIDE BY SIDE"],
+    "difficulty": "easy",
+    "hint1": "The same word appears twice next to each other.",
+    "hint2": "Standing together, shoulder to shoulder.",
+    "items": [
+      {"type": "text", "text": "SIDE", "x": 0.35, "y": 0.5, "fontSize": 34, "rotation": 0},
+      {"type": "text", "text": "SIDE", "x": 0.65, "y": 0.5, "fontSize": 34, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_015",
+    "answer": "JUST BETWEEN YOU AND ME",
+    "acceptedAnswers": ["JUST BETWEEN YOU AND ME", "BETWEEN YOU AND ME"],
+    "difficulty": "medium",
+    "hint1": "One word sits in the middle of two others.",
+    "hint2": "A private conversation phrase.",
+    "items": [
+      {"type": "text", "text": "YOU", "x": 0.2, "y": 0.5, "fontSize": 30, "rotation": 0},
+      {"type": "text", "text": "JUST", "x": 0.5, "y": 0.5, "fontSize": 30, "rotation": 0},
+      {"type": "text", "text": "ME", "x": 0.8, "y": 0.5, "fontSize": 30, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_016",
+    "answer": "BROKEN HEART",
+    "acceptedAnswers": ["BROKEN HEART"],
+    "difficulty": "medium",
+    "hint1": "A word is split in two with a gap.",
+    "hint2": "What you feel after a breakup.",
+    "items": [
+      {"type": "text", "text": "HE", "x": 0.35, "y": 0.5, "fontSize": 36, "rotation": 0},
+      {"type": "text", "text": "ART", "x": 0.65, "y": 0.5, "fontSize": 36, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_017",
+    "answer": "BIG DEAL",
+    "acceptedAnswers": ["BIG DEAL", "BIGDEAL"],
+    "difficulty": "medium",
+    "hint1": "DEAL is written extra large — what's the missing word?",
+    "hint2": "Something important, or sarcastically not.",
+    "items": [
+      {"type": "text", "text": "BIG", "x": 0.5, "y": 0.28, "fontSize": 20, "rotation": 0},
+      {"type": "text", "text": "DEAL", "x": 0.5, "y": 0.58, "fontSize": 52, "rotation": 0}
+    ]
+  },
+  {
+    "id": "easy_018",
+    "answer": "SMALL TALK",
+    "acceptedAnswers": ["SMALL TALK", "SMALLTALK"],
+    "difficulty": "easy",
+    "hint1": "One word is written very small.",
+    "hint2": "Casual chitchat at a party.",
+    "items": [
+      {"type": "text", "text": "TALK", "x": 0.5, "y": 0.5, "fontSize": 14, "rotation": 0}
+    ]
+  },
+  {
+    "id": "medium_019",
+    "answer": "STEP BY STEP",
+    "acceptedAnswers": ["STEP BY STEP"],
+    "difficulty": "medium",
+    "hint1": "The same word climbs diagonally.",
+    "hint2": "One stage at a time.",
+    "items": [
+      {"type": "text", "text": "STEP", "x": 0.25, "y": 0.72, "fontSize": 28, "rotation": 0},
+      {"type": "text", "text": "STEP", "x": 0.45, "y": 0.55, "fontSize": 28, "rotation": 0},
+      {"type": "text", "text": "STEP", "x": 0.65, "y": 0.38, "fontSize": 28, "rotation": 0}
+    ]
+  },
+  {
+    "id": "hard_020",
+    "answer": "CIRCLE OF LIFE",
+    "acceptedAnswers": ["CIRCLE OF LIFE"],
+    "difficulty": "hard",
+    "hint1": "The same word appears around the edges.",
+    "hint2": "A famous phrase from The Lion King.",
+    "items": [
+      {"type": "text", "text": "LIFE", "x": 0.5, "y": 0.18, "fontSize": 22, "rotation": 0},
+      {"type": "text", "text": "LIFE", "x": 0.82, "y": 0.5, "fontSize": 22, "rotation": 90},
+      {"type": "text", "text": "LIFE", "x": 0.5, "y": 0.82, "fontSize": 22, "rotation": 180},
+      {"type": "text", "text": "LIFE", "x": 0.18, "y": 0.5, "fontSize": 22, "rotation": 270}
+    ]
+  }
+]
